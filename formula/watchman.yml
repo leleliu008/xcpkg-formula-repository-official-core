@@ -1,7 +1,7 @@
 pkgtype: exe+lib
 summary: Watch files and take action when they change
-src-url: https://github.com/facebook/watchman/archive/refs/tags/v2026.01.12.00.tar.gz
-src-sha: 5b6be267c159356a77511545b0608b0dcbd1dfa4c6277b0a5385fc221e85392a
+src-url: https://github.com/meta/watchman/archive/refs/tags/v2026.11.23.00.tar.gz
+src-sha: 513a78c03fef7706eec77548c8f9d02f37215c5987e067bb4c462451b930fc9e
 license: MIT
 dep-pkg: python3 libpcre2 libedencommon cpptoml
 bsystem: cmake cargo
