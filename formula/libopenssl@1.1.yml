@@ -1,4 +1,3 @@
-pkgtype: lib
 summary: Cryptography and SSL/TLS Toolkit
 git-url: https://github.com/openssl/openssl
 src-url: https://www.openssl.org/source/openssl-1.1.1w.tar.gz
