@@ -1,6 +1,6 @@
 summary: Thrift functions for querying information from a service
-src-url: https://github.com/meta/fb303/archive/refs/tags/v2026.11.23.00.tar.gz
-src-sha: d32ca0e03d09475f8dbc068ea94b115299b9d87004343565e34cf0b07c052906
+src-url: https://github.com/meta/fb303/archive/refs/tags/v2026.11.30.00.tar.gz
+src-sha: 05b0e206c6774c9c90962a9c8e8e4d4e820a0025fccd8bbca3d6dce0e53b186f
 license: Apache-2.0
 dep-pkg: fbthrift
 install: cmakew -DPYTHON_EXTENSIONS=OFF
