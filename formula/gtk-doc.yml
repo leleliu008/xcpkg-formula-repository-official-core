@@ -1,6 +1,6 @@
 summary: GTK+ documentation tool
-src-url: https://download.gnome.org/sources/gtk-doc/1.37/gtk-doc-1.37.0.tar.xz
-src-sha: 2facfb530ddcd20c03ed4758ef934e832626c393e2cacd23fc1249b7ed0e4246
+src-url: https://download.gnome.org/sources/gtk-doc/1.37/gtk-doc-1.37.1.tar.xz
+src-sha: 2dfab35ba4568b979590af2a7694714ed964bffff0ae0e22a1b64e8d73ddbae0
 license: GPL-2.0-or-later
 dep-pip: pygments lxml
 install: mesonw -Dtests=false -Dyelp_manual=false
