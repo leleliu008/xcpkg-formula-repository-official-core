@@ -1,7 +1,7 @@
 summary: A package manager for the Zig programming language
 web-url: https://nektro.github.io/zigmod/
-src-url: https://github.com/nektro/zigmod/archive/refs/tags/r107.tar.gz
-src-sha: 605717096ebe830591aad10a1dd590bbb0dc2d2ea76fd37840adaeee08fba5d9
+src-url: https://github.com/nektro/zigmod/archive/refs/tags/r108.tar.gz
+src-sha: fdf2cd806c810858aedc9bb36d3ca055f5664c52966800154b0def18f9dafe7c
 license: MIT
 dep-upp: git
 bsystem: zig@0.17
