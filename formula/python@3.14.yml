@@ -1,7 +1,7 @@
 summary: Interpreted, interactive, object-oriented programming language
 git-url: https://github.com/python/cpython
-src-url: https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz
-src-sha: 9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192
+src-url: https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz
+src-sha: f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4
 license: Python-2.0
 dep-pkg: libncurses libopenssl@3 libsqlite3 libmpdec libexpat libgdbm libffi libzstd liblzma libbz2 libz
 ltoable: 0
