@@ -1,6 +1,6 @@
 summary: Command-line interface built-in Visual Studio Code
-src-url: https://github.com/microsoft/vscode/archive/refs/tags/1.149.0.tar.gz
-src-sha: 68688ec02f219a7be9e1ba6fc89d1f5892f8cc04df5be716aec6d0116dbf4e02
+src-url: https://github.com/microsoft/vscode/archive/refs/tags/1.150.0.tar.gz
+src-sha: 37db3a563d4bf30d756377cdd7cc0ca89afa459bacddbd97093344e157ee9159
 license: MIT
 dep-pkg: libopenssl libz
 bscript: cli
