@@ -2,7 +2,7 @@ summary: A small, fast, self-contained, high-reliability, full-featured, SQL dat
 git-url: https://github.com/sqlite/sqlite
 src-url: https://sqlite.org/2026/sqlite-amalgamation-3540000.zip
 src-sha: 68e913b0fe8ec6b4e5f391c594a28872884e80d6cd042a1e50c957be46b5aa4d
-version: 3.54.1
+version: 3.55.0
 license: blessing
 
 # https://www.sqlite.org/compile.html
