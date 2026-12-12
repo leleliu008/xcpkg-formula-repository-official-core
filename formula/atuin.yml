@@ -1,6 +1,6 @@
 summary: Improved shell history for zsh, bash, fish, nushell
-src-url: https://github.com/atuinsh/atuin/releases/download/v18.27.0/source.tar.gz
-src-sha: 651c85e071d5cb0c49ec30b2b52b79b166a7d3e7d1693662fadd16ad9ada913a
-version: 18.27.0
+src-url: https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz
+src-sha: 9201f05bc30f50f63600d45eb745809b078a04d1b162bcc5145391d40b01d00e
+version: 18.28.0
 license: MIT
 install: cargow install --locked --path crates/atuin
