@@ -1,8 +1,8 @@
 pkgtype: lib
 summary: A large collection of free and portable video plugins
 web-url: https://frei0r.dyne.org/
-src-url: https://github.com/dyne/frei0r/archive/refs/tags/v3.8.1.tar.gz
-src-sha: 0883cb48f4de9d2f3dc56fc07d9c2f4aa09e976521bbf7b8e2a5e308bc6f40c2
+src-url: https://github.com/dyne/frei0r/archive/refs/tags/v3.9.0.tar.gz
+src-sha: 55255455fdb9d1c5431f93a1da02ab598bc9805dcdda2b0bc716d02dfe950e9e
 license: GPL-2.0-or-later
 
 dopatch: gsed -i '/find_package (Cairo)/d' CMakeLists.txt
