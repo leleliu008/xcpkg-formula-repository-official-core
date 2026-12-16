@@ -1,6 +1,6 @@
 summary: C++14 implementation of the TLS-1.3 standard
-src-url: https://github.com/facebookincubator/fizz/archive/refs/tags/v2026.12.07.00.tar.gz
-src-sha: ea44831c58e569a04bb331e510846f91000537d3b52e175a8be21c6746ef4ca7
+src-url: https://github.com/facebookincubator/fizz/archive/refs/tags/v2026.12.14.00.tar.gz
+src-sha: 38270625d91674ee8b0abca0150152e5732eef9aeb9de6ae04c085bd802b5a8d
 license: BSD-2-Clause
 dep-pkg: libfolly
 bscript: fizz
