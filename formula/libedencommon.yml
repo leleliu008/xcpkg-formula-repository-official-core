@@ -1,6 +1,6 @@
 summary: A shared library for Watchman and Eden projects
-src-url: https://github.com/facebookexperimental/edencommon/archive/refs/tags/v2026.12.07.00.tar.gz
-src-sha: df6296a5fd381e1a7d308195403d298c9416d2d323b06d67116616a28a494075
+src-url: https://github.com/facebookexperimental/edencommon/archive/refs/tags/v2026.12.14.00.tar.gz
+src-sha: e33ab577d896a0b95823bfe3c3e399b0e1dcbb56690adba7605632ca473bf0eb
 license: MIT
 dep-pkg: libfb303 googletest
 bsystem: cmake
