@@ -1,6 +1,6 @@
 summary: QUIC transport protocol implementation
-src-url: https://github.com/meta/mvfst/archive/refs/tags/v2026.12.07.00.tar.gz
-src-sha: da0e6f6daf582f815c7df37b5bc4eb60fcd953e1b8f01a9f77d7e1b85dfb256d
+src-url: https://github.com/meta/mvfst/archive/refs/tags/v2026.12.14.00.tar.gz
+src-sha: 2c0ab3337500e5bdbf817ea290acaa6ab3d509db264fdc3713175f154589d92a
 license: MIT
 dep-pkg: libfizz
 install: cmakew -DBUILD_TESTS=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON
