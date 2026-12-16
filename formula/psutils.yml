@@ -1,7 +1,7 @@
 summary: A collection utilities for manipulating PostScript documents
 git-url: https://github.com/rrthomas/psutils
-src-url: https://files.pythonhosted.org/packages/a0/6b/735ab226ab8e2ee6b99182312c7346a2e4bd3e825cfdf127f22ce75e853f/psutils-3.3.17.tar.gz
-src-sha: 3ff76cc9f9fb535ec553d1591de56d6dbaa0d9f4df86778f6a49731ebd764cdf
+src-url: https://files.pythonhosted.org/packages/c0/c6/e0c7b1b9f7dc724d1c19ed607a21a6b8dbb3db8d30198bbee82d9bdbc773/psutils-3.3.18.tar.gz
+src-sha: 919009e207d0620897a564af64f1f4b598764afd2900f3a3facfdd219f06739b
 license: GPL-3.0-or-later
 dep-pkg: libpaper
 dep-pip: build pypdf puremagic
