@@ -1,8 +1,8 @@
 summary: Network IDS, IPS, and security monitoring engine
 web-url: https://suricata-ids.org
 git-url: https://github.com/OISF/suricata
-src-url: https://www.openinfosecfoundation.org/download/suricata-8.0.8.tar.gz
-src-sha: bb56bbaeb4da81b4c90e61148f93b789ea924412207388bc9cba0a7ac6a24a8f
+src-url: https://www.openinfosecfoundation.org/download/suricata-8.0.9.tar.gz
+src-sha: fcf4f12278cce0670633b91c9dd87b73d1939cdc86a08572e0f7632d56dcf518
 license: GPL-2.0-or-later
 dep-pkg: libjansson liblz4 libmagic libpcre2 libiconv libyaml libpcap libnet
 dep-upp: libtool
