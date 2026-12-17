@@ -1,5 +1,5 @@
 summary: Language Server for Zig
-src-url: https://github.com/zigtools/zls/archive/refs/tags/0.17.0.tar.gz
-src-sha: f77940720768daf67c01802ea3cf3029dfd8a74afd7b68b39676c4f814dd992e
+src-url: https://github.com/zigtools/zls/archive/refs/tags/0.17.1.tar.gz
+src-sha: 59dc5e8846b12dfd4da7e768ea29192dad621f30057dd4074e1b1746aedf6066
 license: MIT
 bsystem: zig@0.17
