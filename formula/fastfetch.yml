@@ -1,6 +1,6 @@
 summary: A neofetch-like tool for fetching system information and displaying it prettily
-src-url: https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.72.0.tar.gz
-src-sha: 7d5964e7e91a2bc04725cf8fb7f4b0481d528e797dbf2ef60a095cc1b82123e7
+src-url: https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.73.0.tar.gz
+src-sha: 26c1ad3fd414ee645ac5a32daca853bca26d14148c65609c68d7b227a0c1864c
 license: MIT
 dep-pkg: libz libsqlite3
 install: cmakew -DBUILD_FLASHFETCH=OFF
