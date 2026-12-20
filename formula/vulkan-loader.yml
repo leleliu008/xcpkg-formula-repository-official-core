@@ -1,6 +1,6 @@
 summary: Vulkan ICD Loader
-src-url: https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz
-src-sha: 941eff558fc74f248745fb7df367640cf89a8457f216dae498a74ae14b6ba6f7
+src-url: https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz
+src-sha: 9cee8f35624609197e5d9893867bd49b6be2c527099925bf782c916883abaff3
 license: Apache-2.0
 dep-upp: python3
 dep-pkg: vulkan-headers libxrandr
