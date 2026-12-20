@@ -1,8 +1,8 @@
 summary: A generic and open source machine & userspace emulator and virtualizer
 web-url: https://www.qemu.org/
 git-url: https://git.qemu.org/git/qemu.git
-src-url: https://download.qemu.org/qemu-11.1.4.tar.xz
-src-sha: 2ec793f6eb71425797906837e05f7539df2ba580810d5bcfcbb06f2dc9b07458
+src-url: https://download.qemu.org/qemu-11.2.0.tar.xz
+src-sha: baae6eac4a6dbeffaff194e23f0fe7f72514480071bb2d0f0e9b70c3b4aaded5
 license: GPL-2.0-only
 dep-pkg: libncurses libcapstone libslirp libfdt libusb libssh libpng libjpeg-turbo libpixman libnettle libsnappy libzstd liblzo gnutls vde
 dep-upp: libtool gm4 flex bison
