@@ -2,8 +2,8 @@ pkgtype: lib
 summary: An open source graphics library that implements OpenGL, OpenGL ES, Vulkan, OpenCL, and more
 web-url: https://www.mesa3d.org/
 git-url: https://gitlab.freedesktop.org/mesa/mesa
-src-url: https://mesa.freedesktop.org/archive/mesa-26.3.2.tar.xz
-src-sha: a517285df253e605b5f5cb3ed600c2b2d44540e32ce46aa118d244bec89b103d
+src-url: https://mesa.freedesktop.org/archive/mesa-26.3.3.tar.xz
+src-sha: 36d5dd6f96244ceb3ab27e93cd20da63c8c57800151d032955d4d7adc81df025
 license: MIT
 dep-pip: Mako MarkupSafe PyYAML packaging ply
 dep-upp: gm4 flex bison
