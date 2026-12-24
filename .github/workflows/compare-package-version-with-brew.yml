@@ -3,9 +3,6 @@ name: compare package version with brew
 on:
   workflow_dispatch:
 
-  schedule:
-    - cron: '0 4 * * *'
-
 jobs:
   compare:
 
