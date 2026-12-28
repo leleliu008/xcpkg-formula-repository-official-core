@@ -1,6 +1,6 @@
 summary: A high-performance, extensible alternative to ls
-src-url: https://github.com/chaqchase/lla/archive/refs/tags/v0.9.3.tar.gz
-src-sha: 2347660783f1d64068e7f1be7257173f5cd80e8a507d9db26fe9e907b9d39751
+src-url: https://github.com/chaqchase/lla/archive/refs/tags/v0.9.4.tar.gz
+src-sha: 8eba7d654a04effc6bd47b809047f7153e2d428d7f800812f30b6cad8fa6ce09
 license: MIT
 install: |
     cargow install --path lla
