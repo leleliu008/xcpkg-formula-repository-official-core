@@ -1,7 +1,7 @@
 summary: Data wrangler with jq-like query language
 web-url: https://sq.io
-src-url: https://github.com/neilotoole/sq/archive/refs/tags/v0.60.1.tar.gz
-src-sha: a81a2ac605d8d350ec802f6dae0f3a8abf7167ffba07e809ccb4556c6a75f5ee
+src-url: https://github.com/neilotoole/sq/archive/refs/tags/v0.61.0.tar.gz
+src-sha: 0dc165f8961bd39bbab3139e38fe660aa87d3fe0c44ee67ba09de8f63d83df04
 license: MIT
 
 prepare: export CGO_ENABLED=1
